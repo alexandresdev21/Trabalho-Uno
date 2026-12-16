@@ -184,9 +184,3 @@ Além do uso manual pela interface, o jogo foi validado com uma simulação sem 
 - Swing (`javax.swing`, `java.awt`)
 
 ---
-
-## 👤 Autor
-
-Seu Nome — [@seu-usuario](https://github.com/seu-usuario)
-
-> Projeto desenvolvido para fins educacionais.
